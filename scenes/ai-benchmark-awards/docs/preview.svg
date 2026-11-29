@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#142244" />
+      <stop offset="52%" stop-color="#070d1e" />
+      <stop offset="100%" stop-color="#040711" />
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#fbbf24" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111d38" />
+      <stop offset="55%" stop-color="#091022" />
+      <stop offset="100%" stop-color="#050914" />
+    </linearGradient>
+    <radialGradient id="goldAura" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#fbbf24" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="prog" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Space Gallery Backdrop -->
+  <rect width="1280" height="720" fill="url(#bg)" />
+
+  <!-- Circular Twinkling Stars -->
+  <g fill="#f8fafc">
+    <circle cx="110" cy="84" r="1.7" opacity="0.7" />
+    <circle cx="242" cy="142" r="1.2" opacity="0.55" />
+    <circle cx="388" cy="68" r="2.1" fill="#fde68a" opacity="0.85" />
+    <circle cx="520" cy="112" r="1.3" opacity="0.5" />
+    <circle cx="764" cy="78" r="1.8" fill="#bae6fd" opacity="0.75" />
+    <circle cx="912" cy="126" r="1.4" opacity="0.6" />
+    <circle cx="1064" cy="74" r="2.2" fill="#fde68a" opacity="0.85" />
+    <circle cx="1178" cy="158" r="1.5" opacity="0.6" />
+    <circle cx="164" cy="240" r="1.2" opacity="0.4" />
+    <circle cx="1130" cy="260" r="1.4" opacity="0.45" />
+  </g>
+
+  <!-- Brushed Obsidian Gallery Floor Disc & Golden Halo Ring -->
+  <ellipse cx="640" cy="496" rx="510" ry="74" fill="#080f20" stroke="#1e293b" stroke-width="1.5" />
+  <ellipse cx="640" cy="482" rx="225" ry="30" fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0.48" filter="url(#glow)" />
+
+  <!-- Soft Volumetric Spotlight Cone -->
+  <polygon points="565,0 715,0 875,495 405,495" fill="url(#beam)" />
+
+  <!-- Header -->
+  <text x="52" y="54" fill="#fbbf24" font-family="-apple-system, Inter, sans-serif" font-size="13" font-weight="800" letter-spacing="2.2">CATEGORY 01 / 12  ·  DOMAIN LEADER</text>
+  <text x="52" y="92" fill="#ffffff" font-family="-apple-system, Inter, sans-serif" font-size="34" font-weight="800">General &amp; Multi-Benchmark Hubs</text>
+
+  <!-- Left Dimmed Flanking Carousel Monolith (SemiAnalysis GDPx) -->
+  <g transform="translate(88, 198) skewY(6) scale(0.84)" opacity="0.44">
+    <rect x="0" y="0" width="290" height="196" rx="18" fill="url(#cardBg)" stroke="#14b8a6" stroke-width="2.2" />
+    <rect x="65" y="-5" width="160" height="4" rx="2" fill="#14b8a6" />
+    <text x="145" y="34" text-anchor="middle" fill="#14b8a6" font-family="-apple-system, Inter, sans-serif" font-size="11" font-weight="700">12 / 12 · FRONTIER ECON</text>
+    <rect x="115" y="52" width="60" height="60" rx="14" fill="rgba(20,184,166,0.14)" stroke="#14b8a6" stroke-width="2.2" />
+    <path d="M126 98L139 85L148 91L164 69" fill="none" stroke="#14b8a6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="145" y="144" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Inter, sans-serif" font-size="20" font-weight="800">SemiAnalysis GDPx</text>
+    <text x="145" y="170" text-anchor="middle" fill="#14b8a6" font-family="-apple-system, Inter, sans-serif" font-size="12.5" font-weight="700">206 Tasks · ~12% Ceiling</text>
+  </g>
+
+  <!-- Right Dimmed Flanking Carousel Monolith (FrontierCode 2.0) -->
+  <g transform="translate(946, 224) skewY(-6) scale(0.84)" opacity="0.44">
+    <rect x="0" y="0" width="290" height="196" rx="18" fill="url(#cardBg)" stroke="#10b981" stroke-width="2.2" />
+    <rect x="65" y="-5" width="160" height="4" rx="2" fill="#10b981" />
+    <text x="145" y="34" text-anchor="middle" fill="#10b981" font-family="-apple-system, Inter, sans-serif" font-size="11" font-weight="700">02 / 12 · CODING &amp; SWE</text>
+    <rect x="115" y="52" width="60" height="60" rx="14" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="2.2" />
+    <path d="M136 72L126 82L136 92M154 72L164 82L154 92" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="145" y="144" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Inter, sans-serif" font-size="21" font-weight="800">FrontierCode 2.0</text>
+    <text x="145" y="170" text-anchor="middle" fill="#10b981" font-family="-apple-system, Inter, sans-serif" font-size="12.5" font-weight="700">Real OSS PR Mergeability</text>
+  </g>
+
+  <!-- Center Hero 3D Glass & Metal Showcase Monolith (Artificial Analysis) -->
+  <g transform="translate(410, 148)">
+    <!-- Metallic Beveled Outer Chassis -->
+    <rect x="-10" y="-10" width="480" height="316" rx="24" fill="#0d1526" stroke="#334155" stroke-width="3" />
+    <!-- Glowing Accent Top & Bottom Trim Bars -->
+    <rect x="70" y="-12" width="320" height="5" rx="2.5" fill="#fbbf24" filter="url(#glow)" />
+    <rect x="70" y="303" width="320" height="5" rx="2.5" fill="#fbbf24" filter="url(#glow)" />
+    <!-- Glass Display Face -->
+    <rect x="0" y="0" width="460" height="296" rx="16" fill="url(#cardBg)" />
+    <rect x="0" y="0" width="460" height="296" rx="16" fill="url(#goldAura)" />
+    <rect x="12" y="12" width="436" height="272" rx="10" fill="none" stroke="#fbbf24" stroke-opacity="0.38" stroke-width="1.5" />
+
+    <!-- Monolith Kicker -->
+    <text x="230" y="42" text-anchor="middle" fill="#fbbf24" font-family="-apple-system, Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="1.6">01 / 12  ·  GENERAL &amp; MULTI-BENCHMARK HUBS</text>
+
+    <!-- Geometric AA Brand Mark Emblem -->
+    <g transform="translate(182, 64)">
+      <rect x="0" y="0" width="96" height="96" rx="22" fill="rgba(9,15,30,0.88)" stroke="#fbbf24" stroke-width="3.2" />
+      <path d="M19 70L37 26L51 60" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M27 56H44" fill="none" stroke="#fbbf24" stroke-width="4.8" stroke-linecap="round" />
+      <path d="M47 70L64 26L79 70" fill="none" stroke="#f8fafc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M55 56H72" fill="none" stroke="#f8fafc" stroke-width="4.8" stroke-linecap="round" />
+    </g>
+
+    <!-- Winner Title & Hero Metric -->
+    <text x="230" y="204" text-anchor="middle" fill="#ffffff" font-family="-apple-system, Inter, sans-serif" font-size="34" font-weight="800">Artificial Analysis</text>
+    <text x="230" y="236" text-anchor="middle" fill="#fbbf24" font-family="-apple-system, Inter, sans-serif" font-size="18" font-weight="700">1,000+ Models (est. 1,035)</text>
+    <line x1="82" y1="254" x2="378" y2="254" stroke="#94a3b8" stroke-opacity="0.24" stroke-width="1.2" />
+    <text x="230" y="274" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, Inter, sans-serif" font-size="12" font-weight="600">Artificial Analysis  ·  2024  ·  AA Index v5.0.1</text>
+  </g>
+
+  <!-- Docked Detailed Top-1 Winner Card Below Stage -->
+  <rect x="0" y="538" width="1280" height="182" fill="#070c1b" />
+  <rect x="0" y="538" width="1280" height="3" fill="#1e293b" />
+  <rect x="0" y="538" width="460" height="3" fill="url(#prog)" />
+
+  <!-- Top Row inside Detail Card -->
+  <rect x="150" y="556" width="174" height="24" rx="12" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="1.2" />
+  <circle cx="166" cy="568" r="4" fill="#fbbf24" />
+  <text x="178" y="572" fill="#ffffff" font-family="-apple-system, Inter, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1">#1 CATEGORY LEADER</text>
+
+  <!-- 10-Dot Slide Indicator -->
+  <g transform="translate(972, 564)">
+    <rect x="0" y="0" width="22" height="8" rx="4" fill="#fbbf24" />
+    <circle cx="34" cy="4" r="4" fill="#475569" />
+    <circle cx="48" cy="4" r="4" fill="#475569" />
+    <circle cx="62" cy="4" r="4" fill="#475569" />
+    <circle cx="76" cy="4" r="4" fill="#475569" />
+    <circle cx="90" cy="4" r="4" fill="#475569" />
+    <circle cx="104" cy="4" r="4" fill="#475569" />
+    <circle cx="118" cy="4" r="4" fill="#475569" />
+    <circle cx="132" cy="4" r="4" fill="#475569" />
+    <circle cx="146" cy="4" r="4" fill="#475569" />
+  </g>
+
+  <!-- Card Identity: Logo + Name + Metric + Metadata Chips -->
+  <g transform="translate(150, 594)">
+    <rect x="0" y="0" width="54" height="54" rx="13" fill="rgba(251,191,36,0.12)" stroke="#fbbf24" stroke-width="2" />
+    <path d="M11 39L21 15L29 34" fill="none" stroke="#fbbf24" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M15 31H25" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M27 39L36 15L44 39" fill="none" stroke="#f8fafc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M31 31H40" fill="none" stroke="#f8fafc" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+  <text x="220" y="618" fill="#ffffff" font-family="-apple-system, Inter, sans-serif" font-size="26" font-weight="800">Artificial Analysis</text>
+  <text x="1126" y="618" text-anchor="end" fill="#fbbf24" font-family="-apple-system, Inter, sans-serif" font-size="18" font-weight="800">1,000+ Models (est. 1,035)</text>
+  <text x="220" y="644" fill="#94a3b8" font-family="-apple-system, Inter, sans-serif" font-size="12" font-weight="600">Artificial Analysis  ·  Launched 2024  ·  AA Index v5.0.1  ·  High Rigor  ·  Proprietary  ·  San Francisco, US</text>
+  <text x="150" y="674" fill="#93c5fd" font-family="-apple-system, Inter, sans-serif" font-size="12.5" font-weight="600">KEY METRIC: Intelligence Index v5.0.1 + Output TPS + $/1M Tokens</text>
+  <text x="150" y="698" fill="#cbd5e1" font-family="-apple-system, Inter, sans-serif" font-size="13">Leads all active platforms across intelligence, latency, throughput, and API cost—ahead of OpenRouter (500+) and LMArena (400+).</text>
+</svg>
